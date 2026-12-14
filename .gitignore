@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+projects/*/data/
+projects/*/feature_importance.csv
+projects/*/product_return_model.pkl
+projects/*/predicted_churners.xlsx
